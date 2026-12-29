@@ -1,0 +1,6 @@
+{
+  "name": "Kishan weds Sarita",
+  "description": "Wedding invitation for Kishan and Sarita, 25–26 April 2027 at MGM Hall, Kasheli, Maharashtra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
