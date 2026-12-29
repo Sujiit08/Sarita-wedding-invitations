@@ -25,19 +25,25 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
+          cache: 'npm'
 
       - name: Install dependencies
-        run: |
-          if [ -f package-lock.json ]; then
-            npm ci
-          else
-            npm install --no-audit --no-fund
-          fi
+        run: npm ci --no-audit --no-fund
+
+      - name: Type-check
+        run: npm run lint
 
       - name: Build production bundle
         env:
           VITE_BASE_PATH: /Sarita-wedding-invitations/
         run: npm run build
+
+      - name: Verify production assets
+        run: |
+          test -f dist/index.html
+          ls dist/assets/hero_temple_layer-*.webp
+          ls dist/assets/hero_mountains_bg-*.webp
+          ls dist/assets/temple_doors_closed-*.webp
 
       - name: Disable Jekyll processing
         run: touch dist/.nojekyll
