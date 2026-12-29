@@ -1,3 +1,18 @@
+import templeDoorsClosedImg from '../assets/images/temple_doors_closed.webp';
+import templeDoorsClosedSmImg from '../assets/images/temple_doors_closed_sm.webp';
+import heroMountainsBgImg from '../assets/images/hero_mountains_bg.webp';
+import heroMountainsBgSmImg from '../assets/images/hero_mountains_bg_sm.webp';
+import heroTempleLayerImg from '../assets/images/hero_temple_layer.webp';
+import heroTempleLayerSmImg from '../assets/images/hero_temple_layer_sm.webp';
+import peacockPillarsBgImg from '../assets/images/peacock_pillars_bg.webp';
+import peacockPillarsBgSmImg from '../assets/images/peacock_pillars_bg_sm.webp';
+import mandapStoryBgImg from '../assets/images/mandap_story_bg.webp';
+import mandapStoryBgSmImg from '../assets/images/mandap_story_bg_sm.webp';
+import couplePortraitImg from '../assets/images/couple_wedding_portrait.webp';
+import couplePortraitSmImg from '../assets/images/couple_wedding_portrait_sm.webp';
+import elephantLotusClosingImg from '../assets/images/elephant_lotus_closing.webp';
+import elephantLotusClosingSmImg from '../assets/images/elephant_lotus_closing_sm.webp';
+
 export interface WeddingEvent {
   id: string;
   title: string;
@@ -30,20 +45,18 @@ export interface ResponsiveImageAsset {
 }
 
 export const ART_ASSETS = {
-  templeDoorsClosed: '/src/assets/images/temple_doors_closed.webp',
-  templeDoorsClosedSm: '/src/assets/images/temple_doors_closed_sm.webp',
-  heroRamMandir: '/src/assets/images/hero_ram_mandir.webp',
-  heroMountainsBg: '/src/assets/images/hero_mountains_bg.webp',
-  heroTempleLayer: '/src/assets/images/hero_temple_layer.webp',
-  peacockPillarsBg: '/src/assets/images/peacock_pillars_bg.webp',
-  mandapStoryBg: '/src/assets/images/mandap_story_bg.webp',
-  couplePortrait: '/src/assets/images/couple_wedding_portrait.webp',
-  elephantLotusClosing: '/src/assets/images/elephant_lotus_closing.webp',
+  templeDoorsClosed: templeDoorsClosedImg,
+  templeDoorsClosedSm: templeDoorsClosedSmImg,
+  heroMountainsBg: heroMountainsBgImg,
+  heroTempleLayer: heroTempleLayerImg,
+  peacockPillarsBg: peacockPillarsBgImg,
+  mandapStoryBg: mandapStoryBgImg,
+  couplePortrait: couplePortraitImg,
+  elephantLotusClosing: elephantLotusClosingImg,
 } as const;
 
 export const RESPONSIVE_IMAGES: Record<
   | 'templeDoorsClosed'
-  | 'heroRamMandir'
   | 'heroMountainsBg'
   | 'heroTempleLayer'
   | 'peacockPillarsBg'
@@ -53,58 +66,51 @@ export const RESPONSIVE_IMAGES: Record<
   ResponsiveImageAsset
 > = {
   templeDoorsClosed: {
-    src: '/src/assets/images/temple_doors_closed.webp',
-    sm: '/src/assets/images/temple_doors_closed_sm.webp',
-    srcSet: '/src/assets/images/temple_doors_closed_sm.webp 460w, /src/assets/images/temple_doors_closed.webp 720w',
-    width: 720,
-    height: 1290,
-  },
-  heroRamMandir: {
-    src: '/src/assets/images/hero_ram_mandir.webp',
-    sm: '/src/assets/images/hero_ram_mandir_sm.webp',
-    srcSet: '/src/assets/images/hero_ram_mandir_sm.webp 460w, /src/assets/images/hero_ram_mandir.webp 720w',
+    src: templeDoorsClosedImg,
+    sm: templeDoorsClosedSmImg,
+    srcSet: `${templeDoorsClosedSmImg} 460w, ${templeDoorsClosedImg} 720w`,
     width: 720,
     height: 1290,
   },
   heroMountainsBg: {
-    src: '/src/assets/images/hero_mountains_bg.webp',
-    sm: '/src/assets/images/hero_mountains_bg_sm.webp',
-    srcSet: '/src/assets/images/hero_mountains_bg_sm.webp 460w, /src/assets/images/hero_mountains_bg.webp 720w',
+    src: heroMountainsBgImg,
+    sm: heroMountainsBgSmImg,
+    srcSet: `${heroMountainsBgSmImg} 460w, ${heroMountainsBgImg} 720w`,
     width: 720,
     height: 1290,
   },
   heroTempleLayer: {
-    src: '/src/assets/images/hero_temple_layer.webp',
-    sm: '/src/assets/images/hero_temple_layer_sm.webp',
-    srcSet: '/src/assets/images/hero_temple_layer_sm.webp 460w, /src/assets/images/hero_temple_layer.webp 720w',
+    src: heroTempleLayerImg,
+    sm: heroTempleLayerSmImg,
+    srcSet: `${heroTempleLayerSmImg} 460w, ${heroTempleLayerImg} 720w`,
     width: 720,
     height: 1290,
   },
   peacockPillarsBg: {
-    src: '/src/assets/images/peacock_pillars_bg.webp',
-    sm: '/src/assets/images/peacock_pillars_bg_sm.webp',
-    srcSet: '/src/assets/images/peacock_pillars_bg_sm.webp 460w, /src/assets/images/peacock_pillars_bg.webp 720w',
+    src: peacockPillarsBgImg,
+    sm: peacockPillarsBgSmImg,
+    srcSet: `${peacockPillarsBgSmImg} 460w, ${peacockPillarsBgImg} 720w`,
     width: 720,
     height: 1290,
   },
   mandapStoryBg: {
-    src: '/src/assets/images/mandap_story_bg.webp',
-    sm: '/src/assets/images/mandap_story_bg_sm.webp',
-    srcSet: '/src/assets/images/mandap_story_bg_sm.webp 460w, /src/assets/images/mandap_story_bg.webp 720w',
+    src: mandapStoryBgImg,
+    sm: mandapStoryBgSmImg,
+    srcSet: `${mandapStoryBgSmImg} 460w, ${mandapStoryBgImg} 720w`,
     width: 720,
     height: 1290,
   },
   couplePortrait: {
-    src: '/src/assets/images/couple_wedding_portrait.webp',
-    sm: '/src/assets/images/couple_wedding_portrait_sm.webp',
-    srcSet: '/src/assets/images/couple_wedding_portrait_sm.webp 520w, /src/assets/images/couple_wedding_portrait.webp 864w',
+    src: couplePortraitImg,
+    sm: couplePortraitSmImg,
+    srcSet: `${couplePortraitSmImg} 520w, ${couplePortraitImg} 864w`,
     width: 864,
     height: 580,
   },
   elephantLotusClosing: {
-    src: '/src/assets/images/elephant_lotus_closing.webp',
-    sm: '/src/assets/images/elephant_lotus_closing_sm.webp',
-    srcSet: '/src/assets/images/elephant_lotus_closing_sm.webp 460w, /src/assets/images/elephant_lotus_closing.webp 720w',
+    src: elephantLotusClosingImg,
+    sm: elephantLotusClosingSmImg,
+    srcSet: `${elephantLotusClosingSmImg} 460w, ${elephantLotusClosingImg} 720w`,
     width: 720,
     height: 964,
   },
